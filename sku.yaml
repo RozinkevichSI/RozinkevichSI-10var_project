@@ -1,0 +1,7 @@
+path: ./SKU110K_yolo
+train: images/train_sub
+val: images/val_sub
+test: images/test_sub
+
+nc: 1
+names: ['product']

@@ -1,0 +1,4 @@
+Изображение полки,Порог уверенности,"Ground Truth (JSON, опционально)",Результат,Статистика,timestamp
+.gradio\flagged\Изображение полки\e2bcbe38357a0ea12a97\test_23.jpg,0.1,".gradio\flagged\Ground Truth (JSON, опционально)\5bd7e60e4b000dd7a34d\image.webp",.gradio\flagged\Результат\bef0702bb63ae811aba8\image.webp,"Обнаружено товаров: 219  |  Истинных: 0, Пропуски: 0, Ложные: 219",2026-06-26 20:28:11.351496
+.gradio\flagged\Изображение полки\d584869afb1704f87dc7\test_23.jpg,0.1,".gradio\flagged\Ground Truth (JSON, опционально)\4d3fb5411d92bcfd3511\image.webp",.gradio\flagged\Результат\72f71bb6c7028d622f22\image.webp,"Обнаружено товаров: 219  |  Истинных: 0, Пропуски: 0, Ложные: 219",2026-06-26 20:28:14.896645
+.gradio\flagged\Изображение полки\01527101a89dc03d3c05\test_23.jpg,0.1,,.gradio\flagged\Результат\bcc8acfd1d46d6b2d51f\image.webp,Обнаружено товаров: 219,2026-06-26 20:28:26.298924
